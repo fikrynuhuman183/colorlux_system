@@ -1,15 +1,15 @@
 <?php
 /*
 ##############################################################################
-# iProduction - Production and Manufacture Management
+# ZeeProduction - Production and Manufacture Management
 ##############################################################################
-# AUTHOR:        Door Soft
+# AUTHOR:        Zee Soft
 ##############################################################################
-# EMAIL:        info@doorsoft.co
+# EMAIL:        info@zeesoft.co
 ##############################################################################
-# COPYRIGHT:        RESERVED BY Door Soft
+# COPYRIGHT:        RESERVED BY Zee Soft
 ##############################################################################
-# WEBSITE:        https://www.doorsoft.co
+# WEBSITE:        https://www.zeesoft.co
 ##############################################################################
 # This is Helper Functions
 ##############################################################################
@@ -509,9 +509,9 @@ function sendEmail($msg, $email, $subject)
         Config::set('mail.mailers.smtp.password', $config->password);
 
         Mail::send(['text' => 'mail'], $emailcontent, function ($message) use ($email, $sender_email, $subject) {
-            $message->to($email, 'Angel Doctor')
+            $message->to($email, 'Zee Soft')
                 ->subject($subject);
-            $message->from($sender_email, 'Angel Doctor');
+            $message->from($sender_email, 'Zee Soft');
         });
     }
 }

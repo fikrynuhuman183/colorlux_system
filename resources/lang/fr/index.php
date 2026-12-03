@@ -2,7 +2,7 @@
 
 return [
     'start_journey_with_us' => 'Commencez votre voyage avec nous !',
-    'login_text' => 'Développez votre entreprise avec un logiciel iProduction de pointe. Transformez vos opérations en processus fluides et efficaces.',
+    'login_text' => 'Développez votre entreprise avec un logiciel ZeeProduction de pointe. Transformez vos opérations en processus fluides et efficaces.',
     'please_login' => 'Veuillez vous connecter',
     'email' => 'E-mail',
     'password' => 'Mot de passe',

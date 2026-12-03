@@ -78,7 +78,7 @@ if (isset($setting->base_color) && $setting->base_color) {
                                     </thead>
                                     <tbody class="align-middle">
                                         <tr>
-                                            <td>admin@doorsoft.co</td>
+                                            <td>admin@zeesoft.co</td>
                                             <td>123456</td>
                                             <td>
                                                 <button type="button" class="btn btn-primary login_btn_click"><iconify-icon

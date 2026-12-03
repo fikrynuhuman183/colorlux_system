@@ -45,7 +45,7 @@ CREATE TABLE `tbl_admin_settings` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 INSERT INTO `tbl_admin_settings` (`id`, `name_company_name`, `contact_person`, `phone`, `email`, `address`, `logo`, `base_color`, `favicon`, `first_section_image`, `footer`, `date_format`, `currency`, `currency_position`, `precision`, `decimals_separator`, `thousands_separator`, `time_zone`, `web_site`, `created_at`, `del_status`, `updated_at`) VALUES
-(1, 'Door Soft', 'Nazmul Hasan', '+8801812391633', 'info@doorsoft.co', 'House: 18, Road: 6, Nikunja 2, Khilkhet, Dhaka.', '', '#6ab04c', '1597255952_favicon.ico', 'a1e38ee1494380b96242260c6e1cc2b2.png', 'Developed by Whitevue', 'd/m/Y', '$', 'Before', '2', '.', ',', 'Asia/Dhaka', 'https://doorsoft.co', '2020-08-05 09:48:53', 'Live', '2024-09-23 12:57:03');
+(1, 'Zee Soft', '', '', 'info@zeesoft.co', '', '', '#6ab04c', '1597255952_favicon.ico', 'a1e38ee1494380b96242260c6e1cc2b2.png', 'Developed by Infinitezee', 'd/m/Y', '$', 'Before', '2', '.', ',', 'Asia/Dhaka', 'https://zeesoft.co', '2020-08-05 09:48:53', 'Live', '2024-09-23 12:57:03');
 
 CREATE TABLE `tbl_admin_user_menus` (
   `id` int(11) NOT NULL,
@@ -95,7 +95,7 @@ CREATE TABLE `tbl_companies` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_general_ci;
 
 INSERT INTO `tbl_companies` (`id`, `company_name`, `contact_person`, `phone`, `email`, `website`, `address`, `currency`, `timezone`, `date_format`, `logo`, `system_featured_photo`, `is_white_label_change_able`) VALUES
-(1, 'Door Soft', 'Nazmul Hasan', '+8801812391633', 'info@doorsoft.co', 'https://doorsoft.co', 'House: 18, Road: 6, Nikunja 2, Khilkhet, Dhaka.', '$', 'Asia/Dhaka', 'd/m/Y', '', NULL, 1);
+(1, 'Zee Soft', '', '', 'info@zeesoft.co', 'https://zeesoft.co', '', '$', 'Asia/Dhaka', 'd/m/Y', '', NULL, 1);
 
 CREATE TABLE `tbl_customers` (
   `id` int(11) NOT NULL,
@@ -1000,7 +1000,7 @@ CREATE TABLE `tbl_rmstock_adjustment_rmaterials` (
   `rmaterials_id` int(11) DEFAULT NULL,
   `consumption_amount` float(10,2) DEFAULT NULL,
   `inventory_adjustment_id` int(11) DEFAULT NULL,
-  `consumption_status` enum('Plus','Minus','','') DEFAULT NULL,
+  `consumption_status` enum('Plus','Minus','') DEFAULT NULL,
   `outlet_id` int(11) DEFAULT NULL,
   `company_id` int(11) DEFAULT NULL,
   `del_status` varchar(10) DEFAULT 'Live'
@@ -1658,7 +1658,7 @@ CREATE TABLE `tbl_users` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 INSERT INTO `tbl_users` (`id`, `name`, `designation`, `role`, `permission_role`, `email`, `password`, `remember_token`, `email_verified_at`, `phone_number`, `type`, `salary`, `company_id`, `photo`, `question`, `answer`, `status`, `is_first_login`, `created_at`, `updated_at`, `del_status`, `language`) VALUES
-(1, 'Admin', 'Super Admin', NULL, NULL, 'admin@doorsoft.co', '$2y$10$UQyvhZtMxC5zQrFgyb.Tjes5tyyt2CB3znoZ2CJb3gveyGWxRkMxe', NULL, NULL, '01812391633', 'Admin', NULL, 1, '1724527113_man (4) (1).png', 'What is the name of the town you were born?', 'Dhaka', 'Active', 0, '2020-08-05 09:48:53', '2024-10-09 14:58:06', 'Live', 'en');
+(1, 'Admin', 'Super Admin', NULL, NULL, 'admin@zeesoft.co', '$2y$10$UQyvhZtMxC5zQrFgyb.Tjes5tyyt2CB3znoZ2CJb3gveyGWxRkMxe', NULL, NULL, '', 'Admin', NULL, 1, '1724527113_man (4) (1).png', 'What is the name of the town you were born?', 'Dhaka', 'Active', 0, '2020-08-05 09:48:53', '2024-10-09 14:58:06', 'Live', 'en');
 CREATE TABLE `tbl_users_old` (
   `id` int(11) NOT NULL,
   `full_name` varchar(25) NOT NULL,
@@ -1735,7 +1735,7 @@ CREATE TABLE `tbl_white_label_settings` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 INSERT INTO `tbl_white_label_settings` (`id`, `site_title`, `logo`, `mini_logo`, `favicon`, `footer`, `company_name`, `company_website`, `created_at`, `del_status`, `updated_at`) VALUES
-(1, 'iProduction - Production & Manufacture Management Software', 'logo.png', 'mini_logo.png', 'favicon.ico', 'WhiteProduction - Production & Manufacture Management Software', 'Whitevue', 'https://whitevue.com', NULL, 'Live', NULL);
+(1, 'ZeeProduction - Production & Manufacture Management Software', 'logo.png', 'mini_logo.png', 'favicon.ico', 'Infinitezee - Production & Manufacture Management Software', 'Infinitezee', 'https://infinitezee.com', NULL, 'Live', NULL);
 
 CREATE TABLE `tbl_withdraw_deposits` (
   `id` int(11) NOT NULL,

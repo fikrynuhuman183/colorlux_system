@@ -2,7 +2,7 @@
 
 return [
     'start_journey_with_us' => '¡Comienza tu viaje con nosotros!',
-    'login_text' => 'Mejore su negocio con el software iProduction de última generación. Transforme sus operaciones en procesos fluidos y eficientes.',
+    'login_text' => 'Mejore su negocio con el software ZeeProduction de última generación. Transforme sus operaciones en procesos fluidos y eficientes.',
     'please_login' => 'Por favor inicia sesión',
     'email' => 'Correo electrónico',
     'password' => 'Contraseña',

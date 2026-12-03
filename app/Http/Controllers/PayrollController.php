@@ -1,15 +1,15 @@
 <?php
 /*
   ##############################################################################
-  # iProduction - Production and Manufacture Management Software
+  # ZeeProduction - Production and Manufacture Management Software
   ##############################################################################
-  # AUTHOR:		Door Soft
+  # AUTHOR:		Zee Soft
   ##############################################################################
-  # EMAIL:		info@doorsoft.co
+  # EMAIL:		info@zeesoft.co
   ##############################################################################
-  # COPYRIGHT:		RESERVED BY Door Soft
+  # COPYRIGHT:		RESERVED BY Zee Soft
   ##############################################################################
-  # WEBSITE:		https://www.doorsoft.co
+  # WEBSITE:		https://www.zeesoft.co
   ##############################################################################
   # This is PayrollController
   ##############################################################################
@@ -105,7 +105,7 @@ class PayrollController extends Controller
         if(!empty($obj->details_info)){
             $userList = json_decode($obj->details_info);
         } else {
-            $userList = User::where('email', '!=', "admin@doorsoft.co")->where('del_status',"Live")->get();
+            $userList = User::where('email', '!=', "admin@zeesoft.co")->where('del_status',"Live")->get();
         }
         
         $accountList = Account::where('del_status',"Live")->get();

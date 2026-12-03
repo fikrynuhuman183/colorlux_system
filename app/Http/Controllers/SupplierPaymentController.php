@@ -1,15 +1,15 @@
 <?php
 /*
 ##############################################################################
-# iProduction - Production and Manufacture Management Software
+# ZeeProduction - Production and Manufacture Management Software
 ##############################################################################
-# AUTHOR:        Door Soft
+# AUTHOR:        Zee Soft
 ##############################################################################
-# EMAIL:        info@doorsoft.co
+# EMAIL:        info@zeesoft.co
 ##############################################################################
-# COPYRIGHT:        RESERVED BY Door Soft
+# COPYRIGHT:        RESERVED BY Zee Soft
 ##############################################################################
-# WEBSITE:        https://www.doorsoft.co
+# WEBSITE:        https://www.zeesoft.co
 ##############################################################################
 # This is SupplierPaymentController
 ##############################################################################

@@ -148,7 +148,7 @@ switch ($step) {
             $data['url'] = $installation_url;
             $data['ipAddress'] = $_SERVER['REMOTE_ADDR'];
             $data['installDate'] = date('d-m-Y H:i:s');
-            $data['adminEmail'] = 'admin@doorsoft.co';
+            $data['adminEmail'] = 'admin@zeesoft.co';
             $data['adminPassword'] = '123456';
 
             $_SESSION['data'] = $data;
@@ -184,7 +184,7 @@ switch ($step) {
                             <input value="PX-9847-KLMN-2356" id="purchase_code" type="text" name="purchase_code" class="input-large ins_4_ form-control" required="required" data-error="Purchase Code is required" placeholder="Purchase Code" />
                         </div>
                         <!-- modified -->
-                        <input id="owner" type="hidden" name="owner" class="input-large" value="doorsoftco"  />
+                        <input id="owner" type="hidden" name="owner" class="input-large" value="zeesoftco"  />
                     </div>
                     <div class="bottom">
                         <button  type="submit" class="btn btn-primary button_1">Verify</button>
@@ -208,7 +208,7 @@ switch ($step) {
                         <input value="PX-9847-KLMN-2356" id="purchase_code" required="required" type="text" name="purchase_code" class="input-large ins_4 form-control"  data-error="Purchase Code is required" placeholder="Purchase Code" />
                     </div>
                     <!-- modified -->
-                    <input id="owner" type="hidden" name="owner" class="input-large" value="doorsoftco"  />
+                    <input id="owner" type="hidden" name="owner" class="input-large" value="zeesoftco"  />
                 </div>
 
                 <div class="bottom">
@@ -489,7 +489,7 @@ switch ($step) {
                         </form>
                         <form action="<?php echo $base_url?>index.php?step=5" method="POST" class="form-horizontal config_form">
                             <!-- modified -->
-                            <input id="owner" type="hidden" name="owner" class="input-large" value="doorsoftco"  />
+                            <input id="owner" type="hidden" name="owner" class="input-large" value="zeesoftco"  />
                             <input id="purchase_code" type="hidden" name="purchase_code" value="<?php echo $_POST['purchase_code']; ?>" />
                             <input id="username" type="hidden" name="username" value="<?php echo $_POST['username']; ?>" />
                             <div class="bottom bottom_btn_config">
@@ -595,7 +595,7 @@ switch ($step) {
 
             <h3 class="ins_7 ins_8"><i class='fa fa-check'></i> Installation completed!</h3>
             <div class="ins_10">Please login now using the following credential:<br /><br />
-                Email Address: <span class="ins_9">admin@doorsoft.co</span><br />Password: <span class="ins_9">123456</span><br /><br />
+                Email Address: <span class="ins_9">admin@zeesoft.co</span><br />Password: <span class="ins_9">123456</span><br /><br />
             </div>
             <div class="ins_11">Please change your credentials after login.
             </div>

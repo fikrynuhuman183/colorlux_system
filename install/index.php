@@ -11,7 +11,7 @@ $base_url = $root;
 <head>
     <meta charset="utf-8">
     <!-- //need to change -->
-    <title>iProduction | Install</title>
+    <title>ZeeProduction | Install</title>
     <link rel="stylesheet" type="text/css" href="<?php echo $base_url?>css/bootstrap.min.css"/>
     <link href="<?php echo $base_url?>css/custom.css" rel="stylesheet" type="text/css" />
     <link href="<?php echo $base_url?>css/inline.css" rel="stylesheet" type="text/css" />
