@@ -1,0 +1,8 @@
+/vendor
+.env
+/storage/logs/*
+/storage/framework/sessions/*
+/storage/framework/views/*.php
+/storage/framework/cache/data/*
+/storage/framework/cache/laravel-excel
+!index.html
