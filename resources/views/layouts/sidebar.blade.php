@@ -1,13 +1,9 @@
 <div class="logo_Section_main_sidebar">
     <a href="{{ route('home') }}" class="logo-wrapper">
         @php
-            $photo = isset($whiteLabelInfo->mini_logo)
-                ? 'uploads/white_label/' . $whiteLabelInfo->mini_logo
-                : 'frequent_changing/images/mini_logo.png';
+            $photo = 'logo_pics/favicon.ico';
             
-            $logo_lg = isset($whiteLabelInfo->logo)
-                ? 'uploads/white_label/' . $whiteLabelInfo->logo
-                : 'frequent_changing/images/logo.png';
+            $logo_lg = 'logo_pics/logonew.png';
         @endphp
 
         <span class="logo-lg">
