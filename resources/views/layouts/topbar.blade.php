@@ -16,34 +16,6 @@
                                 <iconify-icon icon="solar:clock-circle-broken" width="20"></iconify-icon>
                                 <span class="mobile-d-ln-none">@lang('index.check_in_out')</span>
                         </a>
-                    <!-- Language And Dropdown -->
-                    <div class="dropdown language-dropdown me-2">
-                        @php
-                            $language = auth()->check() && Auth::user()->language != null;
-                        @endphp
-                        <button class="dropdown-toggle new-btn" type="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            @if (auth()->check() && Auth::user()->language != null)
-                                <iconify-icon icon="ion:language" width="20"></iconify-icon>
-                                <span
-                                    class="mobile-d-ln-none">{{ lanFullName(auth()->check() ? Auth::user()->language : '') }}</span>
-                            @else
-                                <iconify-icon icon="ion:language" width="20"></iconify-icon>
-                                <span class="mobile-d-ln-none">English</span>
-                            @endif
-                        </button>
-                        <ul dir="ltr"
-                            class="dropdown-menu dropdown-menu-light dropdown-menu-lang language_dropdown">
-                            @foreach (languageFolders() as $dir)
-                                <li class="lang_list">
-                                    <a class="dropdown-item" href="{{ url('set-locale/' . $dir) }}">
-                                        {{ lanFullName($dir) }}
-                                    </a>
-                                </li>
-                            @endforeach
-                        </ul>
-                    </div>
-
                     <!-- User Image And Dropdown -->
                     <ul class="menu-list">
                         <!-- User Profile And Dropdown -->
