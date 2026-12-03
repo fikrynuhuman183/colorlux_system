@@ -566,7 +566,7 @@ switch ($step) {
 
             if (1) {
                 //need to change
-                $dbtables = file_get_contents(str_rot13('../nffrgf/vcebqhpgvba/pff/qrzb/qngnonfr/vcebqhpgvba.fdy'));
+                $dbtables = file_get_contents('../assets/zeeproduction/css/demo/database/zeeproduction.sql');
                 $dbdata = array(
                     'hostname' => $db['default']['hostname'],
                     'username' => $db['default']['username'],
