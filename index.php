@@ -8,7 +8,7 @@
 
  
 define('LARAVEL_START', microtime(true));
-define('install_stage', "new");
+define('install_stage', "installed");
 if(install_stage=="new"){
      $domain = $_SERVER['HTTP_HOST'] . $_SERVER['SCRIPT_NAME'];
 $domain = preg_replace('/index.php.*/', '', $domain); //remove everything after index.php
