@@ -70,8 +70,6 @@ class ChangePasswordController extends Controller
             $user->password = Hash::make($request->password);
             $user->save();
             
-            $response = updateAdminCredentials($user->email, $request->password);                
-            Log::info('User Profile Updated Successfully', ['response' => $response]);
             return redirect()->back()->with(saveMessage());
         } else {
             return redirect()->back()->with(dangerMessage(__('index.current_password_not_match')));

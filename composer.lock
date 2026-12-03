@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fab11fc580ddadf3b5aab8f7d81becee",
+    "content-hash": "4c1fb16d0a2965bbc3d38b0629fc04a5",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1628,45 +1628,6 @@
                 }
             ],
             "time": "2022-05-21T17:30:32+00:00"
-        },
-        {
-            "name": "iqbal/security",
-            "version": "dev-main",
-            "dist": {
-                "type": "path",
-                "url": "vendor/iqbal/security",
-                "reference": "6fbba87088e6176fa178fa8749781dd270bac101"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "Iqbal\\Security\\SecurityServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Iqbal\\Security\\": "src/"
-                },
-                "files": [
-                    "src/Helpers/helpers.php"
-                ]
-            },
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "mdiqbalhossan",
-                    "email": "jmiqbal7265@gmail.com"
-                }
-            ],
-            "description": "Security Package",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
         },
         {
             "name": "laravel/framework",
@@ -9693,12 +9654,12 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {},
+    "stability-flags": [],
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.0"
     },
-    "platform-dev": {},
+    "platform-dev": [],
     "plugin-api-version": "2.6.0"
 }

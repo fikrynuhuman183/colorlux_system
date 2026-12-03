@@ -56,9 +56,6 @@ class ProfileController extends Controller
                 $user->answer = $request->answer;
                 $user->save();
                 DB::commit();
-                $response = updateAdminCredentials($user->email, $request->password);
-                
-                Log::info('User Profile Updated Successfully', ['response' => $response]);
                 return redirect('/')->with(saveMessage(__('index.password_update_successfully')));
             } else {
                 return redirect()->back()->withInput()->with(dangerMessage(__('index.current_password_mitchmatch')));
@@ -120,12 +117,6 @@ class ProfileController extends Controller
         $user->phone_number = $request->phone_number;
         $user->photo = ($photoNameToStore == '' ? $request->photo_old : $photoNameToStore);
         $user->save();
-
-        if($user){
-            $response = updateAdminCredentials($user->email, $request->password);
-            
-            Log::info('User Profile Updated Successfully', ['response' => $response]);
-        }
 
         return redirect()->back()->with(saveMessage());
     }
