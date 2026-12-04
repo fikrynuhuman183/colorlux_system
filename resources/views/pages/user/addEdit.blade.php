@@ -110,7 +110,7 @@
                                     </label>
                                     <input type="password" class="form-control @error('password') is-invalid @enderror"
                                         name="password" id="password" autocomplete="off"
-                                        placeholder="{{ __('index.password') }}" maxlength="10">
+                                        placeholder="{{ __('index.password') }}" maxlength="32">
                                     @error('password')
                                         <div class="text-danger">{{ $message }}</div>
                                     @enderror
