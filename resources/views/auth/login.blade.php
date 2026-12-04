@@ -17,7 +17,7 @@ if (isset($setting->base_color) && $setting->base_color) {
             @include('utilities.messages')
             <div class="wrap d-md-flex">
                 {{-- For Dynamic Background Image, used inline css --}}
-                <div class="img business-grap" style="background-image: url('{!! $baseURL . 'frequent_changing/images/login-page.jpg' !!}');">
+                <div class="img business-grap" style="background-image: url('{!! $baseURL . 'frequent_changing/images/login-page.jpg' !!}'); background-size: contain; background-color: #f1e6e2;">
                 </div>
                 <div class="login-wrap">
                     <div class="d-flex justify-content-center logo-area">
