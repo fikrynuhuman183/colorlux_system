@@ -18,12 +18,6 @@ if (isset($setting->base_color) && $setting->base_color) {
             <div class="wrap d-md-flex">
                 {{-- For Dynamic Background Image, used inline css --}}
                 <div class="img business-grap" style="background-image: url('{!! $baseURL . 'frequent_changing/images/login-page.jpg' !!}');">
-                    <div class="overlay">
-                        <div>
-                            <h4>@lang('index.start_journey_with_us')</h4>
-                            <p>@lang('index.login_text')</p>
-                        </div>
-                    </div>
                 </div>
                 <div class="login-wrap">
                     <div class="d-flex justify-content-center logo-area">
