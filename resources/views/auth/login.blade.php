@@ -19,7 +19,8 @@ if (isset($setting->base_color) && $setting->base_color) {
                 <div class="login-wrap" style="width:100%">
                     <div class="d-flex justify-content-center logo-area">
                         <a href="{{ route('login') }}">
-                            <img src="{!! $baseURL . 'logo_pics/Main_logo.png' !!}" alt="site-logo" width="180">
+                            <img src="{!! $baseURL .
+                                (isset($whiteLabelInfo->logo) ? 'uploads/white_label/' . $whiteLabelInfo->logo : 'images/logo.png') !!}" alt="site-logo">
                         </a>
                     </div>
                     <div class="d-flex">

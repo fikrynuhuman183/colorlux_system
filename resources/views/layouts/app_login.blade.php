@@ -31,7 +31,10 @@ if (isset($setting->base_color) && $setting->base_color) {
     <script src="{!! $baseURL . 'frequent_changing/js/login.js' !!}"></script>
     <link rel="stylesheet" href="{!! $baseURL . 'frequent_changing/css/login_new.css' !!}">
 
-    <link rel="shortcut icon" href="{!! $baseURL . 'logo_pics/favicon.ico' !!}" type="image/x-icon">
+    <link rel="shortcut icon" href="{!! $baseURL .
+        (isset($whiteLabelInfo->favicon)
+            ? 'uploads/white_label/' . $whiteLabelInfo->favicon
+            : 'assets/branding/favicon.ico') !!}" type="image/x-icon">
     
 
     <!-- Select2 -->

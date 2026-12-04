@@ -46,7 +46,10 @@ if (isset($setting->base_color) && $setting->base_color) {
 
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="{!! $baseURL . 'logo_pics/favicon.ico' !!}" type="image/x-icon">
+    <link rel="shortcut icon" href="{!! $baseURL .
+        (isset($whiteLabelInfo->favicon)
+            ? 'uploads/white_label/' . $whiteLabelInfo->favicon
+            : 'assets/branding/favicon.ico') !!}" type="image/x-icon">
 
     <!-- Theme style -->
     <link rel="stylesheet" href="{!! $baseURL . 'assets/dist/css/AdminLTE.css?v=2' !!}">
