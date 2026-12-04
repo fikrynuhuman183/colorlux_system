@@ -15,6 +15,9 @@ $app = new Illuminate\Foundation\Application(
     $_ENV['APP_BASE_PATH'] ?? dirname(__DIR__)
 );
 
+// The project root is the web root (no public/ folder), so point public_path() there.
+$app->instance('path.public', $app->basePath());
+
 /*
 |--------------------------------------------------------------------------
 | Bind Important Interfaces

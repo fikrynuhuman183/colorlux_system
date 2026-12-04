@@ -14,6 +14,12 @@ $uri = urldecode(
 // This file allows us to emulate Apache's "mod_rewrite" functionality from the
 // built-in PHP web server. This provides a convenient way to test a Laravel
 // application without having installed a "real" web server software here.
+// Mirror the .htaccess deny rules: no dotfiles (.env, .git), SQL dumps or logs.
+if (preg_match('#/\.|\.(sql|log)$#i', $uri)) {
+    http_response_code(404);
+    return true;
+}
+
 if ($uri !== '/' && is_file(__DIR__.$uri)) {
     return false;
 }

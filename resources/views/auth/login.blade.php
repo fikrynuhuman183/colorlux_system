@@ -12,11 +12,20 @@ if (isset($setting->base_color) && $setting->base_color) {
 @extends('layouts.app_login')
 
 @section('content')
-    <div class="col-md-8 col-lg-5 login-card-wrapper">
+    <div class="col-md-12 col-lg-10 login-card-wrapper">
         <div class="login-parent-wrapper">
             @include('utilities.messages')
             <div class="wrap d-md-flex">
-                <div class="login-wrap" style="width:100%">
+                {{-- For Dynamic Background Image, used inline css --}}
+                <div class="img business-grap" style="background-image: url('{!! $baseURL . 'frequent_changing/images/login-page.jpg' !!}');">
+                    <div class="overlay">
+                        <div>
+                            <h4>@lang('index.start_journey_with_us')</h4>
+                            <p>@lang('index.login_text')</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="login-wrap">
                     <div class="d-flex justify-content-center logo-area">
                         <a href="{{ route('login') }}">
                             <img src="{!! $baseURL .

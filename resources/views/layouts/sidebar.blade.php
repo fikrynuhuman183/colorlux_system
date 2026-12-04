@@ -17,7 +17,7 @@
             <img src="{{ $baseURL . $photo }}" class="img-circle" alt="Logo Image">
         </span>
     </a>
-    <a href="#" class="sidebar-toggle set_collapse" data-status="2" data-toggle="push-menu" role="button"
+    <a href="#" class="sidebar-toggle set_collapse" data-status="{{ session('is_collapse') == 'Yes' ? 1 : 0 }}" data-toggle="push-menu" role="button"
         style="transform: rotate(0deg); transition: 0.7s;">
         <iconify-icon icon="solar:round-alt-arrow-left-broken" width="25"></iconify-icon>
     </a>
